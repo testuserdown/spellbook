@@ -1,4 +1,4 @@
 window.__ENV = {
-    TITLE: "SPELLBOOK OF THE TRENCHES",
+    TITLE: "Memorial Wall",
     X: "https://x.com/new",
 };
